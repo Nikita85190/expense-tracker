@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__expense-tracker__get_all_expenses",
+      "mcp__expense-tracker__delete_expense"
+    ]
+  }
+}

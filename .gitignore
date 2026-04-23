@@ -1,0 +1,13 @@
+# .NET
+api/**/bin/
+api/**/obj/
+
+# Python
+mcp-server/.venv/
+mcp-server/__pycache__/
+mcp-server/*.pyc
+*.pyc
+
+# Secrets
+.env
+*.user
